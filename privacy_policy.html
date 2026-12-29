@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for FlashSpark / ومضة القراءة / Lesefunke (com.flashspark.app) — 100% Offline-First, Zero Ads, Zero Data Collection.">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy — FlashSpark | ومضة القراءة | Lesefunke</title>
+  <style>
+    :root {
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --surface-soft: #F5F1E9;
+      --ink: #1C1917;
+      --ink-muted: #57534E;
+      --accent: #C62828;
+      --accent-soft: #FEF2F2;
+      --accent-border: #FECACA;
+      --ok-bg: #ECFDF5;
+      --ok-ink: #065F46;
+      --ok-border: #A7F3D0;
+      --border: #E7E2D8;
+      --radius: 16px;
+      --shadow: 0 8px 28px rgba(28, 25, 23, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Arabic", "Geeza Pro", "Tahoma", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 248, 244, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--ink);
+    }
+
+    .brand-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .brand-pkg {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--ink-muted);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 2px 8px;
+      border-radius: 999px;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 6px;
+      direction: ltr;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 24px auto 48px;
+      padding: 0 18px;
+    }
+
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px 18px;
+    }
+
+    .meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .meta-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--ink-muted);
+    }
+
+    .meta-value {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    .meta-value a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .meta-value a:hover {
+      text-decoration: underline;
+    }
+
+    .policy-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px 28px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Progressive enhancement: all 3 languages stay visible to non-JS crawlers/bots */
+    html.js-enabled .policy-section {
+      display: none;
+    }
+
+    html.js-enabled .policy-section.active {
+      display: block;
+    }
+
+    .policy-section h1 {
+      margin: 0 0 12px;
+      font-size: 1.65rem;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+
+    .lead {
+      margin: 0 0 18px;
+      color: var(--ink-muted);
+      font-size: 1.02rem;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--ok-ink);
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .policy-section h2 {
+      margin: 26px 0 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 1.15rem;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .policy-section h2:first-of-type {
+      margin-top: 10px;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    .policy-section p {
+      margin: 0 0 10px;
+    }
+
+    .policy-section ul {
+      margin: 8px 0 14px;
+      padding-inline-start: 22px;
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      direction: ltr;
+      unicode-bidi: isolate;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin: 14px 0;
+      font-size: 0.95rem;
+    }
+
+    .ltr-token {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--ink-muted);
+      font-size: 0.86rem;
+      padding: 8px 16px 28px;
+    }
+
+    @media (max-width: 600px) {
+      .policy-card {
+        padding: 22px 18px;
+      }
+
+      .policy-section h1 {
+        font-size: 1.38rem;
+      }
+
+      .topbar-inner {
+        padding: 10px 14px;
+      }
+
+      .lang-btn {
+        padding: 6px 11px;
+        font-size: 0.85rem;
+      }
+    }
+
+    @media print {
+      .topbar {
+        position: static;
+        background: none;
+        border: none;
+      }
+      .lang-switcher {
+        display: none;
+      }
+      body {
+        background: #FFFFFF;
+      }
+      .meta-card,
+      .policy-card {
+        box-shadow: none;
+        border-color: #D4D4D4;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>FlashSpark &bull; ومضة القراءة &bull; Lesefunke</span>
+        <span class="brand-pkg">com.flashspark.app</span>
+      </div>
+      <nav class="lang-switcher" aria-label="Language switcher">
+        <button type="button" class="lang-btn" id="btn-ar" data-lang="ar" aria-pressed="false">العربية</button>
+        <button type="button" class="lang-btn active" id="btn-en" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" id="btn-de" data-lang="de" aria-pressed="false">Deutsch</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="meta-card" aria-label="App and Developer Information">
+      <div class="meta-item">
+        <span class="meta-label">App / التطبيق</span>
+        <span class="meta-value">FlashSpark &bull; ومضة القراءة &bull; Lesefunke</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Package ID</span>
+        <span class="meta-value"><span class="ltr-token">com.flashspark.app</span></span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Developer / المطوّر / Entwickler</span>
+        <span class="meta-value">Housseen Alshtiwi</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Privacy &amp; Support / الدعم</span>
+        <span class="meta-value"><a href="mailto:saeer.2011@gmail.com">saeer.2011@gmail.com</a></span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Effective Date / تاريخ السريان</span>
+        <span class="meta-value"><span class="ltr-token">2026-12-29</span> (v1.0.0)</span>
+      </div>
+    </section>
+
+    <!-- ARABIC SECTION -->
+    <article id="ar" class="policy-card policy-section" lang="ar" dir="rtl">
+      <h1>سياسة الخصوصية لتطبيق «ومضة القراءة» (FlashSpark)</h1>
+      <p class="lead">
+        نحن نضع خصوصية أسرتك وطفلك فوق كل اعتبار. صُمّم تطبيق <strong>ومضة القراءة (<span class="ltr-token">FlashSpark</span> — <code>com.flashspark.app</code>)</strong>، الذي يطوّره <strong>Housseen Alshtiwi</strong>، ليكون أداة تعليمية للوالدين تعمل <strong>محلياً بالكامل على جهازك (100% Offline-First)</strong> دون خوادم خارجية ودون تتبع ودون إعلانات.
+      </p>
+      <div class="pill-row">
+        <span class="pill">لا جمع للبيانات</span>
+        <span class="pill">لا مشاركة مع أطراف ثالثة</span>
+        <span class="pill">صفر إعلانات وصفر تتبع</span>
+        <span class="pill">محلي 100% على جهازك</span>
+      </div>
+
+      <h2>1. البيانات التي نجمعها أو نشاركها: صفر (Data Safety: لا جمع / لا مشاركة)</h2>
+      <ul>
+        <li><strong>لا نجمع</strong> ولا نرسل ولا نخزّن على أي خوادم خارجية أي بيانات شخصية تخص الوالدين أو الأطفال (مثل الأسماء، تواريخ الميلاد، التسجيلات الصوتية، الصور، معرّفات الأجهزة، أو بيانات الاستخدام).</li>
+        <li><strong>لا يتطلب التطبيق إنشاء حساب</strong> أو تسجيل دخول أو تقديم بريد إلكتروني أو رقم هاتف.</li>
+        <li><strong>لا نبيع ولا نشارك</strong> أي بيانات مع أي أطراف ثالثة.</li>
+        <li><strong>صفر إعلانات وصفر أدوات تتبع:</strong> لا يحتوي التطبيق على أي شبكات إعلانية أو حزم تحليلات أو تتبع سلوكي، وقد أُزيل إذن معرّف الإعلانات (<code>com.google.android.gms.permission.AD_ID</code>) صراحةً من التطبيق.</li>
+      </ul>
+
+      <h2>2. البيانات المحفوظة محلياً على جهازك فقط</h2>
+      <p>تُحفظ البيانات التالية داخل مساحة التخزين الخاصة بالتطبيق على جهازك فقط ولا تغادر جهازك إطلاقاً:</p>
+      <ul>
+        <li><strong>ملفات الأطفال وتقدم الجلسات:</strong> اسم/لقب الطفل، <strong>شهر وسنة الميلاد فقط (<code>YYYY-MM</code> — دون طلب يوم الميلاد إطلاقاً حفاظاً على الخصوصية)</strong> لتحديث خطة القراءة المناسبة للعمر (<span class="ltr-token">3–72</span> شهراً) تلقائياً، ولغة التعلّم (العربية، الإنجليزية، الألمانية)، ولغة واجهة التطبيق، وسجل وجداول تقدم جلسات القراءة وبطاقات الكمية والنقاط.</li>
+        <li><strong>البطاقات والكتب المخصصة:</strong> الكلمات والكتب التي ينشئها الوالدان.</li>
+        <li><strong>الصور المختارة اختيارياً:</strong> عند إضافة صورة إلى كتاب مخصص، يستخدم التطبيق منتقي الصور الرسمي في أندرويد (<code>Android Photo Picker / PickVisualMedia</code>) لتمكينك من اختيار صورة محددة دون منح التطبيق صلاحية الوصول إلى معرض الصور بالكامل، وتُنسخ الصورة المختارة داخل التخزين الداخلي الخاص بالتطبيق فقط.</li>
+        <li><strong>تسجيلات صوت الوالدين (اختيارية):</strong> تُحفظ المقاطع الصوتية التي يسجلها الوالدان للبطاقات داخل مساحة التخزين الخاصة بالتطبيق على الجهاز فقط، ولا تُرفع إلى الإنترنت ولا تُستخدم لأي أغراض أخرى.</li>
+        <li><strong>تفضيلات التذكيرات وحالة الاشتراك المحلي:</strong> مواعيد التذكير اليومية المحلية وحالة تفعيل باقة Pro المحفوظة محلياً في <code>SharedPreferences</code> بوضع خاص (<code>MODE_PRIVATE</code>) لضمان عمل التطبيق دون اتصال بالإنترنت.</li>
+        <li><strong>تعطيل النسخ الاحتياطي السحابي التلقائي والنقل المباشر بين الأجهزة (<code>D2D</code>):</strong> تم تعطيل النسخ الاحتياطي السحابي التلقائي في أندرويد وكذلك النقل المباشر التلقائي بين الأجهزة (<code>Device-to-Device / D2D</code>) عبر <code>allowBackup="false"</code> و<code>fullBackupContent="false"</code> وملف <code>dataExtractionRules</code> الذي يستبعد صراحةً جميع النطاقات الخمسة (<code>root</code>, <code>file</code>, <code>database</code>, <code>sharedpref</code>, <code>external</code>) في <code>&lt;cloud-backup&gt;</code> و<code>&lt;device-transfer&gt;</code>، لمنع خروج بيانات الطفل أو تسجيلاته أو صوره تلقائياً بأي صورة.</li>
+      </ul>
+
+      <h2>3. تصدير وطباعة PDF والنسخ الاحتياطي المحلي المشفّر وويدجت الشاشة الرئيسية</h2>
+      <ul>
+        <li><strong>تصدير وطباعة ملفات PDF (محلياً عبر SAF):</strong> يتيح التطبيق للوالد (خلف <strong>بوابة الوالدين</strong>) إنشاء ملفات A4 PDF قابلة للطباعة للبطاقات أو الكتب <strong>محلياً بالكامل على الجهاز</strong> وكتابتها مباشرةً في الموقع الذي يختاره الوالد عبر إطار الوصول للتخزين الرسمي في أندرويد (<code>Storage Access Framework / SAF</code>) دون طلب أي أذونات تخزين ودون استخدام <code>FileProvider</code> ودون رفع أي بيانات للخوادم. بمجرد حفظ الملف خارج التطبيق بأمر الوالد (مثل مجلد التنزيلات أو الطابعة أو خدمة سحابية يختارها الوالد)، يخضع الملف لسياسات الجهة أو الجهاز الذي اختاره الوالد.</li>
+        <li><strong>النسخ الاحتياطي المحلي المشفّر (<code>AES-256-GCM</code> — باقة Pro):</strong> يمكن للوالد (خلف <strong>بوابة الوالدين</strong>) إنشاء نسخة احتياطية محلية مشفّرة (تضم ملفات الأطفال والبطاقات والكتب والصور وتسجيلات صوت الوالدين، و<strong>تستثني تماماً</strong> بيانات اشتراك Google Play) وحفظها أو استعادتها عبر <code>SAF</code> دون أذونات تخزين. يتم التشفير محلياً بنسبة 100% باستخدام <strong><code>AES-256-GCM</code> و<code>PBKDF2WithHmacSHA256</code></strong> بكلمة مرور يختارها الوالد وحده. <strong>تنبيه مهم:</strong> لا نملك خوادم ولا نطّلع على كلمة مرورك، لذا <strong>لا يمكن استرداد أو إعادة تعيين كلمة المرور المفقودة أبداً</strong>. وفي حال اختار الوالد نقل الملف المشفّر خارج الجهاز، يتم ذلك تحت مسؤوليته المباشرة.</li>
+        <li><strong>ويدجت الشاشة الرئيسية (خالي من بيانات الطفل):</strong> يظهر الويدجت الاختياري على <strong>الشاشة الرئيسية فقط</strong> (<code>home_screen</code> — ولا يظهر على شاشة القفل)، ولا يعرض <strong>أي بيانات شخصية للطفل</strong> (لا اسم الطفل، ولا صورته، ولا عمره أو شهر/سنة ميلاده)، بل يعرض فقط عدد مجموعات القراءة والأعداد الجاهزة ومدة الجلسات اليومية المحايدة، ويُمسح محتواه فوراً عند حذف البيانات.</li>
+      </ul>
+
+      <h2>4. الأذونات التي يطلبها التطبيق</h2>
+      <ul>
+        <li><strong>الميكروفون (<code>RECORD_AUDIO</code> — اختياري):</strong> يُطلب فقط إذا اختار الوالد تسجيل صوته للبطاقات. يعمل التطبيق بالكامل في الوضع الصامت أو عبر النطق المحلي للجهاز (<code>Text-to-Speech</code>) دون هذا الإذن.</li>
+        <li><strong>الإشعارات (<code>POST_NOTIFICATIONS</code> — اختياري على Android 13 فأحدث):</strong> يُطلب بعد شاشة توضيح مسبقة فقط إذا فعّل الوالد تذكيرات الجلسات اليومية المحلية.</li>
+        <li><strong>محرك النطق المحلي (<code>TTS_SERVICE</code>):</strong> للاستفادة من محرك تحويل النص إلى كلام المثبت محلياً على جهازك فقط.</li>
+        <li><strong>فوترة Google Play (<code>com.android.vending.BILLING</code>):</strong> تُستخدم حصرياً عبر مكتبة Google Play Billing الرسمية لعرض أسعار الباقات المدفوعة وإتمام عمليات الشراء أو استعادتها.</li>
+        <li><strong>أذونات لا نطلبها أبداً:</strong> لا نطلب أذونات التخزين أو المعرض، ولا الكاميرا، ولا الموقع الجغرافي، ولا جهات الاتصال، ولا معرّف الإعلانات.</li>
+      </ul>
+
+      <h2>5. المشتريات داخل التطبيق والرموز الترويجية الرسمية (Google Play Billing)</h2>
+      <p>يوفّر التطبيق ترقية اختيارية لباقة <strong>Pro</strong> (اشتراك شهري متجدد <code>flashspark_pro_monthly</code>، اشتراك سنوي متجدد <code>flashspark_pro_yearly</code>، أو شراء مدى الحياة لمرة واحدة <code>flashspark_pro_lifetime</code>) تتم معالجتها بالكامل وبشكل آمن عبر <strong>Google Play Billing</strong> التابعة لشركة Google LLC:</p>
+      <ul>
+        <li>نحن لا نطّلع ولا نخزّن بيانات بطاقتك البنكية أو تفاصيل الفوترة.</li>
+        <li>تخضع معاملات الدفع لسياسة خصوصية Google وشروط خدمة Google Play.</li>
+        <li><strong>الرموز الترويجية الرسمية:</strong> تُسترد أي رموز ترويجية أو هدايا لباقة Pro <strong>حصرياً عبر نظام Google Play الرسمي</strong> (<code>https://play.google.com/redeem</code> أو نافذة دفع Google Play خلف بوابة الوالدين)، وترتبط مباشرةً بحساب Google الخاص بك؛ ولا يحتوي التطبيق على أي خانات لرموز خارجية خارج Google Play.</li>
+        <li>يمكنك إدارة اشتراكك أو إلغاؤه في أي وقت عبر زر <strong>«إدارة الاشتراك في Google Play»</strong> داخل الإعدادات (خلف بوابة الوالدين) أو مباشرة عبر: <strong>متجر Google Play ← الدفعات والاشتراكات ← الاشتراكات</strong>، كما يمكنك استعادة مشترياتك عبر زر «استعادة المشتريات» داخل التطبيق.</li>
+      </ul>
+
+      <h2>6. خصوصية الأطفال وسياسة العائلات (Google Play Families / COPPA / GDPR-K)</h2>
+      <ul>
+        <li>صُمّم التطبيق ليستعمله <strong>الوالدان ومقدمو الرعاية</strong> لإجراء جلسات قراءة وبطاقات كمية قصيرة مع الأطفال الصغار (<span class="ltr-token">3–72</span> شهراً / حتى 6 سنوات).</li>
+        <li>لا نجمع أي معلومات شخصية عن الأطفال دون سن 13 عاماً (أو دون 16 عاماً في المنطقة الاقتصادية الأوروبية)، إذ تبقى جميع البيانات محلية بالكامل على الجهاز.</li>
+        <li>يحمي التطبيق شاشات الشراء واسترداد رموز Google Play وإدارة الاشتراك والإعدادات وتصدير PDF والنسخ الاحتياطي المشفّر وحذف البيانات والروابط الخارجية عبر <strong>بوابة الوالدين (Parental Gate)</strong> بتحدٍّ حسابي لمنع وصول الأطفال غير المقصود.</li>
+      </ul>
+
+      <h2>7. التحكم في البيانات وحذفها بالكامل</h2>
+      <ul>
+        <li>يمكنك حذف ملف طفل محدد، أو بطاقة، أو تسجيل صوتي، أو كتاب مخصص مباشرة من داخل التطبيق.</li>
+        <li>يمكنك <strong>مسح جميع بيانات التطبيق بالكامل</strong> (بما يشمل جميع جداول قاعدة البيانات وملفات الأطفال وبيانات <code>YYYY-MM</code> والبطاقات والتسجيلات الصوتية والصور والكتب وتفضيلات التذكيرات وتصفير ويدجت الشاشة الرئيسية) من <strong>الإعدادات</strong> (بعد اجتياز بوابة الوالدين)، حيث يُنفَّذ تنظيف وضغط فوري لقاعدة البيانات (<code>SQLite VACUUM</code>) ومسح كامل للملفات المؤقتة وملفات PDF والنسخ المؤقتة في <code>cacheDir</code>، أو عبر مسح بيانات التطبيق / إلغاء تثبيته من إعدادات جهاز أندرويد.</li>
+        <li>نظراً لأننا لا نملك خوادم ولا نحتفظ بأي نسخ خارجية لبياناتك، فإن الحذف من داخل التطبيق أو إلغاء التثبيت يمحو جميع بياناتك المخزنة داخل التطبيق نهائياً وفوراً.</li>
+      </ul>
+
+      <h2>8. إخلاء المسؤولية وعدم الانتساب</h2>
+      <div class="callout">
+        تطبيق <strong>ومضة القراءة (<span class="ltr-token">FlashSpark</span>)</strong> أداة تعليمية مستقلة لمساعدة الوالدين على ممارسة بطاقات القراءة الكلية وبطاقات الكمية المبكرة، وهو <strong>غير تابع ولا مرتبط ولا معتمد ولا مدعوم</strong> من قِبل معهد تحقيق القدرات البشرية (IAHP) أو مؤسسة Doman International أو أي جهة تابعة لها.
+      </div>
+
+      <h2>9. التعديلات والتواصل</h2>
+      <p>قد نقوم بتحديث هذه السياسة عند إضافة ميزات جديدة، وسننشر أي تحديث على هذه الصفحة مع تحديث «تاريخ السريان». للاستفسارات المتعلقة بالخصوصية أو الدعم، يرجى التواصل مع المطوّر <strong>Housseen Alshtiwi</strong> عبر البريد الإلكتروني: <a href="mailto:saeer.2011@gmail.com">saeer.2011@gmail.com</a>.</p>
+    </article>
+
+    <!-- ENGLISH SECTION -->
+    <article id="en" class="policy-card policy-section active" lang="en" dir="ltr">
+      <h1>Privacy Policy — FlashSpark</h1>
+      <p class="lead">
+        We take your family's and child's privacy seriously. <strong>FlashSpark (<code>com.flashspark.app</code>)</strong>, developed by <strong>Housseen Alshtiwi</strong>, is built as a <strong>100% offline-first, parent-operated educational tool</strong> with no developer backend servers, no ads, and no tracking.
+      </p>
+      <div class="pill-row">
+        <span class="pill">Zero Data Collected</span>
+        <span class="pill">Zero Third-Party Sharing</span>
+        <span class="pill">Zero Ads &amp; Zero Tracking</span>
+        <span class="pill">100% On-Device Storage</span>
+      </div>
+
+      <h2>1. Data We Collect or Share: None (Data Safety: No Data Collected / No Data Shared)</h2>
+      <ul>
+        <li>We <strong>do not collect, transmit, store on external servers, sell, or share</strong> any personal or sensitive user data from parents or children (including names, birth dates, voice recordings, photos, device identifiers, or usage analytics).</li>
+        <li><strong>No account or sign-in is required.</strong> We never ask for an email address, phone number, or cloud login.</li>
+        <li><strong>Zero Ads &amp; Zero Tracking SDKs:</strong> FlashSpark contains no advertising SDKs, no third-party analytics, and no telemetry. The Android Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>) is explicitly removed from the app manifest.</li>
+      </ul>
+
+      <h2>2. Data Stored Strictly Locally on Your Device</h2>
+      <p>All content you create remains exclusively in private on-device storage and never leaves your device:</p>
+      <ul>
+        <li><strong>Child Profiles &amp; Session Progress:</strong> Child display name/nickname, <strong>birth month and year only (<code>YYYY-MM</code> — strictly without the birth day for child privacy)</strong> solely to keep the age-adaptive reading plan (3–72 months) updated automatically each month, selected learning language (Arabic, English, German), app interface language, and reading/Quantity Dots session history and progress tables.</li>
+        <li><strong>Custom Cards &amp; Books:</strong> Words, flashcards, and custom books created by parents.</li>
+        <li><strong>Optional Photos:</strong> When adding an image to a custom book, the app uses the system <strong>Android Photo Picker</strong> (<code>PickVisualMedia</code>) so you select only specific photos without granting broad gallery/storage access. Selected images are copied solely into the app's private internal storage.</li>
+        <li><strong>Optional Parent Voice Recordings:</strong> Audio recordings created by parents for flashcards are stored solely in private on-device app storage. They are never uploaded, shared, or used for voice recognition or model training.</li>
+        <li><strong>Local Reminders &amp; Cached Entitlement:</strong> Local daily reminder schedules (via Android <code>WorkManager</code>) and cached Pro entitlement status (<code>SharedPreferences</code> in <code>MODE_PRIVATE</code>) to enable 100% offline access.</li>
+        <li><strong>Automatic Cloud Backup &amp; Device-to-Device (<code>D2D</code>) Transfer Disabled:</strong> Both Android Cloud Auto Backup and Android 12+ automatic Device-to-Device (<code>D2D</code>) data transfer are explicitly disabled via <code>android:allowBackup="false"</code>, <code>android:fullBackupContent="false"</code>, and <code>android:dataExtractionRules</code> excluding all five storage domains (<code>root</code>, <code>file</code>, <code>database</code>, <code>sharedpref</code>, <code>external</code>) under both <code>&lt;cloud-backup&gt;</code> and <code>&lt;device-transfer&gt;</code>, ensuring child profiles, voice recordings, and photos never leave your device automatically.</li>
+      </ul>
+
+      <h2>3. Local PDF Export, Encrypted Local Backup &amp; Privacy-Safe Home Widget</h2>
+      <ul>
+        <li><strong>Printable A4 PDF Export (Local via SAF):</strong> Behind the <strong>Parental Gate</strong>, parents may generate printable A4 PDF files of cards or books <strong>100% locally on the device</strong> and write them directly to a location chosen by the parent via the <strong>Android Storage Access Framework (<code>SAF</code>)</strong> with zero storage permissions, no <code>FileProvider</code>, and zero server uploads. Once saved outside the app at the parent's direction (e.g., Downloads, printer, or cloud folder), that exported file is governed by the parent's chosen destination.</li>
+        <li><strong>Offline Encrypted Local Backup (<code>AES-256-GCM</code> — Pro):</strong> Behind the <strong>Parental Gate</strong>, Pro users may manually create or restore an encrypted local backup archive (containing child profiles, progress, custom cards, books, photos, and parent voice clips — and <strong>strictly excluding</strong> Google Play billing entitlements) via <code>SAF</code> with zero storage permissions. Encryption happens 100% locally using <strong><code>AES-256-GCM</code> + <code>PBKDF2WithHmacSHA256</code></strong> with a password chosen exclusively by the parent. <strong>Important:</strong> Because we operate zero servers and never see your password, <strong>a forgotten backup password can never be recovered or reset</strong>. Any external transfer or cloud storage of the encrypted file is performed solely at the parent's discretion.</li>
+        <li><strong>Privacy-Safe Home Screen Widget:</strong> The optional widget appears on the <strong>home screen only</strong> (<code>home_screen</code> — never on the lock screen) and displays <strong>zero child personal information</strong> (no child name, photo, age, or birth month/year). It shows only neutral ready reading/Quantity Dots set counts and daily screen-time duration, and clears immediately when local data is deleted.</li>
+      </ul>
+
+      <h2>4. Permissions Used by the App</h2>
+      <ul>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code> — Optional):</strong> Requested only if a parent chooses to record their own voice for cards. The app works completely in silent mode or with on-device Text-to-Speech without this permission.</li>
+        <li><strong>Notifications (<code>POST_NOTIFICATIONS</code> — Optional on Android 13+):</strong> Requested after an in-app explanation only if a parent turns on local daily reading reminders.</li>
+        <li><strong>Local Text-to-Speech Query (<code>TTS_SERVICE</code>):</strong> Scoped Android package visibility solely to use on-device Text-to-Speech engines.</li>
+        <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Included via the official Google Play Billing Library solely to display localized pricing, process optional Pro purchases/subscriptions, and restore purchases.</li>
+        <li><strong>Permissions We Never Request:</strong> No Storage/Media permissions, no Camera, no Location, no Contacts, and no Advertising ID.</li>
+      </ul>
+
+      <h2>5. In-App Purchases &amp; Official Google Play Promo Codes</h2>
+      <p>FlashSpark offers optional <strong>Pro</strong> upgrades (auto-renewing Monthly Subscription <code>flashspark_pro_monthly</code>, auto-renewing Yearly Subscription <code>flashspark_pro_yearly</code>, or Lifetime One-Time Purchase <code>flashspark_pro_lifetime</code>), processed exclusively by <strong>Google Play Billing</strong> (Google LLC):</p>
+      <ul>
+        <li>We never see, process, or store your payment card, bank details, or billing address.</li>
+        <li>Billing transactions are handled directly by Google Play under Google's Privacy Policy and Google Play Terms of Service.</li>
+        <li><strong>Official Promo Code Redemption:</strong> Any promotional or gift codes for Pro are redeemed <strong>exclusively through official Google Play</strong> (<code>https://play.google.com/redeem</code> or Google Play's checkout flow behind the Parental Gate) and linked directly to your Google account. FlashSpark contains no custom off-Play unlock or coupon code boxes.</li>
+        <li>Subscriptions renew automatically unless cancelled via the <strong>Manage Subscription on Google Play</strong> button in Settings (behind the Parental Gate) or directly in <strong>Google Play Store → Payments &amp; subscriptions → Subscriptions</strong>. Previously purchased or redeemed entitlements can be restored anytime via <strong>Restore Purchases</strong>.</li>
+      </ul>
+
+      <h2>6. Children's Privacy (Google Play Families Policy, COPPA &amp; GDPR-K)</h2>
+      <ul>
+        <li>FlashSpark is designed to be operated by <strong>parents and caregivers</strong> during short shared early-reading and Quantity Dots sessions with young children (3–72 months / up to age 6).</li>
+        <li>We do not knowingly collect personal information from children under 13 (or under 16 in the EEA/UK) because <strong>zero data leaves the device</strong>.</li>
+        <li>Purchases, official Google Play code redemption, subscription management, settings, PDF export, encrypted backup/restore, external links, and data deletion controls are protected behind a <strong>Parental Gate</strong> (randomized math verification) to prevent unintended access by children.</li>
+      </ul>
+
+      <h2>7. Data Control &amp; Complete Deletion</h2>
+      <ul>
+        <li>You may delete individual child profiles, custom cards, voice recordings, or custom books at any time inside the app.</li>
+        <li>You may <strong>permanently erase all app data</strong> (including all database tables, profiles, <code>YYYY-MM</code> values, cards, recordings, books, photos, reminder preferences, and reset the Home Screen Widget) via <strong>Settings</strong> (behind the Parental Gate) — which also runs <strong><code>SQLite VACUUM</code></strong> to compact and clear freed database pages and wipes temporary PDF exports and staging files in <code>cacheDir</code> — or by clearing app storage / uninstalling the app via Android Settings.</li>
+        <li>Because we operate no servers and store no remote copies of your data, in-app deletion or uninstalling immediately and irreversibly deletes all data stored inside the app.</li>
+      </ul>
+
+      <h2>8. Non-Affiliation Disclaimer</h2>
+      <div class="callout">
+        <strong>FlashSpark</strong> is an independent educational tool designed for parents practicing early whole-word flashcards and visual Quantity Dots. It is <strong>not affiliated with, endorsed by, sponsored by, or officially connected to</strong> The Institutes for the Achievement of Human Potential (IAHP) or Doman International.
+      </div>
+
+      <h2>9. Changes to This Policy &amp; Contact Us</h2>
+      <p>We may update this Privacy Policy if app functionality changes. Any updates will be published on this page with an updated Effective Date. For privacy or support inquiries, please contact the developer <strong>Housseen Alshtiwi</strong> at <a href="mailto:saeer.2011@gmail.com">saeer.2011@gmail.com</a>.</p>
+    </article>
+
+    <!-- GERMAN SECTION -->
+    <article id="de" class="policy-card policy-section" lang="de" dir="ltr">
+      <h1>Datenschutzerklärung — Lesefunke (FlashSpark)</h1>
+      <p class="lead">
+        Der Schutz der Privatsphäre Ihrer Familie und Ihres Kindes hat für uns höchste Priorität. <strong>Lesefunke (FlashSpark — <code>com.flashspark.app</code>)</strong>, entwickelt von <strong>Housseen Alshtiwi</strong>, wurde als <strong>zu 100 % lokal arbeitende (Offline-First) Lern-App für Eltern</strong> entwickelt — ohne eigene Server, ohne Werbung und ohne Tracking.
+      </p>
+      <div class="pill-row">
+        <span class="pill">Keine Datenerhebung</span>
+        <span class="pill">Keine Weitergabe an Dritte</span>
+        <span class="pill">Keine Werbung &amp; kein Tracking</span>
+        <span class="pill">100 % lokal auf Ihrem Gerät</span>
+      </div>
+
+      <h2>1. Erhebung und Weitergabe personenbezogener Daten: Keine (Data Safety: Keine Erhebung / Keine Weitergabe)</h2>
+      <ul>
+        <li>Wir <strong>erheben, übertragen, speichern auf externen Servern, verkaufen oder teilen keinerlei personenbezogene Daten</strong> von Eltern oder Kindern (weder Namen, Geburtsdaten, Sprachaufnahmen, Fotos, Gerätekennungen noch Nutzungsstatistiken).</li>
+        <li><strong>Kein Benutzerkonto erforderlich:</strong> Die App benötigt weder eine Registrierung noch eine E-Mail-Adresse oder Telefonnummer.</li>
+        <li><strong>Keine Werbung, kein Tracking:</strong> Die App enthält keinerlei Werbenetzwerke, Analyse-SDKs oder Telemetrie. Die Berechtigung für die Werbe-ID (<code>com.google.android.gms.permission.AD_ID</code>) wurde ausdrücklich aus dem App-Manifest entfernt.</li>
+      </ul>
+
+      <h2>2. Ausschließlich lokale Speicherung auf Ihrem Gerät</h2>
+      <p>Alle von Ihnen erstellten Inhalte verbleiben ausschließlich im privaten App-Speicher auf Ihrem Gerät und verlassen dieses zu keinem Zeitpunkt:</p>
+      <ul>
+        <li><strong>Kinderprofile &amp; Lernfortschritt:</strong> Anzeigename/Spitzname des Kindes, <strong>ausschließlich Geburtsmonat und -jahr (<code>YYYY-MM</code> — ausdrücklich ohne Geburtstag zum Schutz der Privatsphäre)</strong>, um den altersangepassten Leseplan (3–72 Monate) monatlich automatisch aktuell zu halten, gewählte Lernsprache (Arabisch, Englisch, Deutsch), App-Sprache sowie der Verlauf und die Fortschrittstabellen für Lesen und Mengen-Punkte.</li>
+        <li><strong>Eigene Wortkarten &amp; Bücher:</strong> Selbst erstellte Wörter und eigene Bücher der Eltern.</li>
+        <li><strong>Optionale Fotos:</strong> Beim Hinzufügen eines Bildes zu einem eigenen Buch nutzt die App den offiziellen <strong>Android Photo Picker</strong> (<code>PickVisualMedia</code>). So geben Sie nur gezielt ausgewählte Fotos frei, ohne allgemeinen Speicher- oder Galeriezugriff zu erteilen. Ausgewählte Bilder werden ausschließlich lokal im privaten App-Speicher abgelegt.</li>
+        <li><strong>Optionale Sprachaufnahmen der Eltern:</strong> Sprachaufnahmen, die Eltern für Wortkarten aufnehmen, werden ausschließlich lokal im privaten App-Speicher gesichert und niemals ins Internet hochgeladen oder für Spracherkennung/KI-Training verwendet.</li>
+        <li><strong>Lokale Erinnerungen &amp; lokaler Pro-Status:</strong> Lokale Erinnerungszeiten (über Android <code>WorkManager</code>) sowie der lokal zwischengespeicherte Pro-Lizenzstatus (<code>SharedPreferences</code>, <code>MODE_PRIVATE</code>) für die vollständige Offline-Nutzung.</li>
+        <li><strong>Automatisches Cloud-Backup &amp; Geräte-zu-Geräte-Transfer (<code>D2D</code>) deaktiviert:</strong> Sowohl das automatische Android-Cloud-Backup als auch die automatische direkte Datenübertragung zwischen Geräten (<code>Device-to-Device / D2D</code> ab Android 12) sind über <code>android:allowBackup="false"</code>, <code>android:fullBackupContent="false"</code> sowie <code>android:dataExtractionRules</code> (mit ausdrücklichem Ausschluss aller fünf Speicherbereiche <code>root</code>, <code>file</code>, <code>database</code>, <code>sharedpref</code>, <code>external</code> unter <code>&lt;cloud-backup&gt;</code> und <code>&lt;device-transfer&gt;</code>) vollständig deaktiviert.</li>
+      </ul>
+
+      <h2>3. Lokaler PDF-Export, verschlüsseltes lokales Backup &amp; datenschutzsicheres Startbildschirm-Widget</h2>
+      <ul>
+        <li><strong>Druckbarer A4-PDF-Export (lokal über SAF):</strong> Hinter der <strong>Eltern-Sperre (Parental Gate)</strong> können Eltern druckbare A4-PDFs ihrer Karten oder Bücher <strong>zu 100 % lokal auf dem Gerät</strong> erstellen und direkt an einem von ihnen über das <strong>Android Storage Access Framework (<code>SAF</code>)</strong> gewählten Speicherort sichern — ohne Speicherberechtigungen, ohne <code>FileProvider</code> und ohne Server-Upload. Sobald eine PDF-Datei auf ausdrückliche Anweisung der Eltern außerhalb der App gespeichert oder gedruckt wird, liegt sie im Verantwortungsbereich des gewählten Zielorts.</li>
+        <li><strong>Verschlüsseltes lokales Offline-Backup (<code>AES-256-GCM</code> — Pro):</strong> Hinter der <strong>Eltern-Sperre</strong> können Pro-Nutzer manuell ein verschlüsseltes lokales Backup (mit Kinderprofilen, Fortschritt, eigenen Karten, Büchern, Fotos und Eltern-Sprachaufnahmen — jedoch <strong>ausdrücklich ohne</strong> Google Play-Kaufberechtigungen) über <code>SAF</code> ohne Speicherberechtigungen erstellen oder wiederherstellen. Die Verschlüsselung erfolgt zu 100 % lokal mittels <strong><code>AES-256-GCM</code> und <code>PBKDF2WithHmacSHA256</code></strong> mit einem frei gewählten Eltern-Passwort. <strong>Wichtiger Hinweis:</strong> Da wir keine Server betreiben und Ihr Passwort niemals kennen, <strong>kann ein vergessenes Backup-Passwort niemals wiederhergestellt oder zurückgesetzt werden</strong>. Eine optionale externe Ablage der verschlüsselten Datei liegt allein in der Verantwortung der Eltern.</li>
+        <li><strong>Datenschutzsicheres Startbildschirm-Widget:</strong> Das optionale Widget erscheint <strong>ausschließlich auf dem Startbildschirm</strong> (<code>home_screen</code> — niemals auf dem Sperrbildschirm) und zeigt <strong>keinerlei personenbezogene Kinderdaten</strong> (kein Name, kein Foto, kein Alter, kein Geburtsmonat/-jahr), sondern nur neutrale Angaben zu bereiten Lese- und Mengen-Sets sowie der heutigen Bildschirmzeit; beim Löschen aller Daten wird es sofort zurückgesetzt.</li>
+      </ul>
+
+      <h2>4. Verwendete App-Berechtigungen</h2>
+      <ul>
+        <li><strong>Mikrofon (<code>RECORD_AUDIO</code> — optional):</strong> Nur wenn Eltern eigene Sprachaufnahmen für Karten erstellen möchten. Die App funktioniert auch ohne diese Berechtigung vollständig im Stumm-Modus oder mit lokaler Sprachausgabe (TTS).</li>
+        <li><strong>Benachrichtigungen (<code>POST_NOTIFICATIONS</code> — optional ab Android 13):</strong> Nur nach vorherigem Hinweis, wenn Eltern lokale tägliche Leseerinnerungen aktivieren.</li>
+        <li><strong>Lokale Sprachausgabe (<code>TTS_SERVICE</code>):</strong> Eingeschränkte Paketsichtbarkeit ausschließlich zur Nutzung lokal installierter Text-to-Speech-Dienste.</li>
+        <li><strong>Google Play Billing (<code>com.android.vending.BILLING</code>):</strong> Über die offizielle Google Play Billing-Bibliothek ausschließlich zur Anzeige von Preisen sowie zum Kauf und zur Wiederherstellung optionaler Pro-Funktionen.</li>
+        <li><strong>Nicht angeforderte Berechtigungen:</strong> Kein Speicher-/Medienzugriff, keine Kamera, kein Standort, keine Kontakte und keine Werbe-ID.</li>
+      </ul>
+
+      <h2>5. In-App-Käufe &amp; offizielle Google Play-Gutscheincodes</h2>
+      <p>Optionale <strong>Pro</strong>-Angebote (Monatsabo mit automatischer Verlängerung <code>flashspark_pro_monthly</code>, Jahresabo mit automatischer Verlängerung <code>flashspark_pro_yearly</code> oder einmaliger Lebenszeit-Kauf <code>flashspark_pro_lifetime</code>) werden ausschließlich über <strong>Google Play Billing</strong> (Google Ireland Limited / Google LLC) abgewickelt:</p>
+      <ul>
+        <li>Wir erhalten und speichern keinerlei Zahlungs-, Kreditkarten- oder Rechnungsdaten.</li>
+        <li>Die Zahlungsabwicklung erfolgt eigenverantwortlich durch Google gemäß der Google-Datenschutzerklärung und den Google Play-Nutzungsbedingungen.</li>
+        <li><strong>Offizielle Gutscheincodes:</strong> Aktions- oder Geschenkcodes für Pro werden <strong>ausschließlich über Google Play</strong> (<code>https://play.google.com/redeem</code> oder im Google Play-Bezahlvorgang hinter der Eltern-Sperre) eingelöst und direkt mit Ihrem Google-Konto verknüpft. Die App enthält keine eigenen Freischaltfelder außerhalb von Google Play.</li>
+        <li>Abonnements verlängern sich automatisch, sofern sie nicht über die Schaltfläche <strong>„Abo bei Google Play verwalten“</strong> in den Einstellungen (hinter der Eltern-Sperre) oder direkt unter <strong>Google Play Store → Zahlungen und Abos → Abos</strong> gekündigt werden. Bestehende Käufe können jederzeit über <strong>„Käufe wiederherstellen“</strong> wiederhergestellt werden.</li>
+      </ul>
+
+      <h2>6. Datenschutz für Kinder (Google Play Families Policy, DSGVO Art. 8 &amp; COPPA)</h2>
+      <ul>
+        <li>Lesefunke (FlashSpark) ist für die <strong>Bedienung durch Eltern und Erziehungsberechtigte</strong> während kurzer gemeinsamer Lese- und Mengen-Punkte-Einheiten mit Kleinkindern (3–72 Monate / bis 6 Jahre) konzipiert.</li>
+        <li>Wir erheben wissentlich keinerlei personenbezogene Daten von Kindern unter 16 Jahren (gemäß Art. 8 DSGVO) bzw. unter 13 Jahren (COPPA), da <strong>keine Daten das Gerät verlassen</strong>.</li>
+        <li>Käufe, offizielle Google Play-Code-Einlösung, Aboverwaltung, Einstellungen, PDF-Export, verschlüsseltes Backup/Restore, externe Links und Löschfunktionen sind durch eine <strong>Eltern-Sperre (Parental Gate)</strong> mit wechselnder Rechenaufgabe geschützt.</li>
+      </ul>
+
+      <h2>7. Ihre Rechte (DSGVO) und vollständige Datenlöschung</h2>
+      <ul>
+        <li>Sie können einzelne Kinderprofile, Wortkarten, Sprachaufnahmen oder Bücher direkt in der App löschen.</li>
+        <li>Sie können <strong>sämtliche App-Daten vollständig löschen</strong> (einschließlich aller Datenbanktabellen, Profile, <code>YYYY-MM</code>-Angaben, Karten, Sprachaufnahmen, Fotos, Bücher, Erinnerungseinstellungen sowie Zurücksetzen des Widgets) über die <strong>Einstellungen</strong> (nach der Eltern-Sperre) — dabei werden zusätzlich ein <strong><code>SQLite VACUUM</code></strong> zur Bereinigung freigegebener Datenbankseiten sowie eine vollständige Löschung temporärer PDF- und Backup-Dateien im <code>cacheDir</code> ausgeführt — oder durch Löschen des App-Speichers bzw. Deinstallation der App in den Android-Einstellungen.</li>
+        <li>Da wir keine Server betreiben und keine Kopien Ihrer Daten außerhalb Ihres Geräts speichern, werden sämtliche innerhalb der App gespeicherten Daten durch das Löschen oder die Deinstallation sofort und unwiderruflich entfernt.</li>
+        <li>Bei datenschutzrechtlichen Fragen oder zur Ausübung Ihrer Rechte nach der DSGVO (Auskunft, Löschung, Beschwerde bei einer Aufsichtsbehörde) erreichen Sie den Verantwortlichen <strong>Housseen Alshtiwi</strong> jederzeit unter <a href="mailto:saeer.2011@gmail.com">saeer.2011@gmail.com</a>.</li>
+      </ul>
+
+      <h2>8. Hinweis zur Unabhängigkeit (Kein offizielles Angebot)</h2>
+      <div class="callout">
+        <strong>Lesefunke (FlashSpark)</strong> ist ein unabhängiges Lernwerkzeug für Eltern zum gemeinsamen Üben mit Ganzwort-Lernkarten und visuellen Mengen-Punkten. Es besteht <strong>keine Verbindung, Zugehörigkeit, Unterstützung oder offizielle Genehmigung</strong> seitens <em>The Institutes for the Achievement of Human Potential (IAHP)</em> oder <em>Doman International</em>.
+      </div>
+
+      <h2>9. Änderungen und Kontakt</h2>
+      <p>Wir behalten uns vor, diese Datenschutzerklärung bei funktionalen Änderungen der App zu aktualisieren. Die jeweils aktuelle Fassung wird auf dieser Seite mit aktualisiertem Gültigkeitsdatum veröffentlicht. Verantwortlicher Entwickler &amp; Kontakt für Datenschutzanfragen: <strong>Housseen Alshtiwi</strong> — <a href="mailto:saeer.2011@gmail.com">saeer.2011@gmail.com</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Housseen Alshtiwi &bull; FlashSpark / ومضة القراءة / Lesefunke (<span class="ltr-token">com.flashspark.app</span>) &bull;
+    <a href="mailto:saeer.2011@gmail.com">saeer.2011@gmail.com</a>
+  </footer>
+
+  <script>
+    (function () {
+      var supported = ["ar", "en", "de"];
+      var titles = {
+        ar: "سياسة الخصوصية — ومضة القراءة (FlashSpark)",
+        en: "Privacy Policy — FlashSpark",
+        de: "Datenschutzerklärung — Lesefunke (FlashSpark)"
+      };
+
+      document.documentElement.classList.add("js-enabled");
+
+      function selectLang(lang, updateHash) {
+        if (supported.indexOf(lang) === -1) lang = "en";
+        var sections = document.querySelectorAll(".policy-section");
+        for (var i = 0; i < sections.length; i++) {
+          var isMatch = sections[i].id === lang;
+          sections[i].classList.toggle("active", isMatch);
+        }
+        var buttons = document.querySelectorAll(".lang-btn");
+        for (var j = 0; j < buttons.length; j++) {
+          var active = buttons[j].getAttribute("data-lang") === lang;
+          buttons[j].classList.toggle("active", active);
+          buttons[j].setAttribute("aria-pressed", active ? "true" : "false");
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+        document.title = titles[lang];
+        if (updateHash && window.history && window.history.replaceState) {
+          window.history.replaceState(null, "", "#" + lang);
+        }
+      }
+
+      var btns = document.querySelectorAll(".lang-btn");
+      for (var k = 0; k < btns.length; k++) {
+        btns[k].addEventListener("click", function () {
+          selectLang(this.getAttribute("data-lang"), true);
+        });
+      }
+
+      function detectInitialLang() {
+        var params = new URLSearchParams(window.location.search || "");
+        var q = (params.get("lang") || "").toLowerCase().slice(0, 2);
+        if (supported.indexOf(q) !== -1) return q;
+        var hash = (window.location.hash || "").replace("#", "").toLowerCase().slice(0, 2);
+        if (supported.indexOf(hash) !== -1) return hash;
+        var nav = (navigator.language || "en").toLowerCase().slice(0, 2);
+        if (supported.indexOf(nav) !== -1) return nav;
+        return "en";
+      }
+
+      selectLang(detectInitialLang(), false);
+    })();
+  </script>
+</body>
+</html>
